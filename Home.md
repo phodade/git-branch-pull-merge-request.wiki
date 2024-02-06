@@ -1,4 +1,4 @@
-	### Second day learning of Internship
+### Second day learning of Internship
 
 ## 1.What is Git Branch
 •	A Git branch is like a separate timeline within a project's development history. 
