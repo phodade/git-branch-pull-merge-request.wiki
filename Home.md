@@ -1,4 +1,4 @@
-# * Second day learning of Internship
+# Second day learning of Internship
 
 ## 1.What is Git Branch
 •	A Git branch is like a separate timeline within a project's development history.
@@ -31,16 +31,19 @@
 1)	Add your changes to the staging area:
 
 	git add .
+
 This command adds all modified files to the staging area. 
 
 2)	Commit your changes with a meaningful message:
 
 	git commit -m "Your commit message here"
+
 Replace “Your commit message here” with a brief description of the changes you've made.
 
 3)Push your changes to the newly created branch:
 
 	git push origin <branch_name>
+
 Used to push the commits made in a local branch to a branch with the same name on the remote repository
 
 ## 5.	Open Pull Request from new branch to main branch.
