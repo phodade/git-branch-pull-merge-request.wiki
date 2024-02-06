@@ -1,9 +1,12 @@
 # * Second day learning of Internship
 
 ## 1.What is Git Branch
-•	A Git branch is like a separate timeline within a project's development history. 
+•	A Git branch is like a separate timeline within a project's development history.
+ 
 •	It allows you to work on new features or fixes without affecting the main project until you're ready. 
+
 •	Once your changes are tested and complete, you can merge them back into the main branch.
+
 ## 2. What is Git merge
 •	Git merge is a command used to combine changes from one branch into another, typically bringing the changes made in a feature branch into the main branch. 
 •	This process integrates the divergent histories of different branches, incorporating the changes seamlessly and preserving the project's overall progress.
